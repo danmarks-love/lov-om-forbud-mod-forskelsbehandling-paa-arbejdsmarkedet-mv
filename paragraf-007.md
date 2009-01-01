@@ -1,0 +1,5 @@
+## § 7.
+
+Personer, hvis rettigheder er krænket ved overtrædelse af §§ 2-4, kan tilkendes en godtgørelse.
+
+Stk. 2. En person, der udsættes for ufordelagtig behandling eller ufordelagtige følger, fordi denne har fremsat krav om ligebehandling efter §§ 2-4, kan tilkendes en godtgørelse.
