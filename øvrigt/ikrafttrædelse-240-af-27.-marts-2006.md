@@ -1,4 +1,4 @@
-## Lov nr. 240 af 27. marts 2006 om ændring af lov om forbud mod forskelsbehandling på arbejdsmarkedet m.v. (Undtagelse for unge under 18 år), der indeholder ændringer vedrørende § 5 og § 5 a, indeholder følgende ikrafttrædelsesbestemmelse:
+## Lov nr. 240 af 27. marts 2006 (Undtagelse for unge under 18 år) indeholder følgende ikrafttrædelsesbestemmelse:
 
 § 2
 

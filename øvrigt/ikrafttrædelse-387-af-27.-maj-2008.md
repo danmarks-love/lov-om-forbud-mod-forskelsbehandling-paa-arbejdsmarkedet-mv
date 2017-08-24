@@ -1,4 +1,4 @@
-## Lov nr. 387 af 27. maj 2008 om Ligebehandlingsnævnet, der inderholder ændringer vedrørende § 8 a, indeholder følgende ikrafttrædelsesbestemmelse:
+## Lov nr. 387 af 27. maj 2008 om Ligebehandlingsnævnet indeholder følgende ikrafttrædelsesbestemmelse:
 
 § 14
 
