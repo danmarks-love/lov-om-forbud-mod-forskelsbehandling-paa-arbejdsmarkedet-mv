@@ -1,3 +1,3 @@
 ## § 4.
 
-En arbejdsgiver må ikke i forbindelse med eller under ansættelsen af en lønmodtager anmode om, indhente eller modtage og gøre brug af oplysninger om dennes race, hudfarve, religion eller tro, politiske anskuelse, seksuelle orientering eller nationale, sociale eller etniske oprindelse.
+En arbejdsgiver må ikke i forbindelse med eller under ansættelsen af en lønmodtager anmode om, indhente eller modtage og gøre brug af oplysninger om dennes race, hudfarve, religion eller tro, politiske anskuelse, seksuelle orientering, kønsidentitet, kønsudtryk eller kønskarakteristika eller nationale, sociale eller etniske oprindelse.

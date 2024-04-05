@@ -2,4 +2,4 @@
 
 § 2
 
-Loven træder i kraft dagen efter bekendtgørelse i Lovtidende.
+Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende.

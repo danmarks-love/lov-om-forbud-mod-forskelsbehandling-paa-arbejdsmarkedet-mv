@@ -1,4 +1,4 @@
-## Lov nr. 1542 af 20. december 2006 (Forhøjelse af aldersgrænsen for aftaler om fratræden) indeholder følgende ikrafttrædelsesbestemmelse:
+## Lov nr. 1542 af 20. december 2006 om ændring af lov om forbud mod forskelsbehandling på arbejdsmarkedet m.v. (Forhøjelse af aldersgrænsen for aftaler om fratræden) indeholder følgende ikrafttrædelses- og overgangsbestemmelser:
 
 § 2
 

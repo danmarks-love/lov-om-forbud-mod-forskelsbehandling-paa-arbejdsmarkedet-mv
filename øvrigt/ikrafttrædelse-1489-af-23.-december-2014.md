@@ -1,4 +1,4 @@
-## Lov nr. 1489 af 23. december 2014 (Ophævelse af 70-årsgrænse m.v.) indeholder følgende ikrafttrædelsesbestemmelse:
+## Lov nr. 1489 af 23. december 2014 om ændring af lov om forbud mod forskelsbehandling på arbejdsmarkedet m.v. (Ophævelse af 70-årsgrænse m.v.) indeholder følgende ikrafttrædelses- og overgangsbestemmelser:
 
 § 2
 

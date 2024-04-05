@@ -1,4 +1,4 @@
-## Lov nr. 1417 af 22. december 2004 (Indsættelse af alder og handicap som kriterier i loven) indeholder følgende ikrafttrædelsesbestemmelse:
+## Lov nr. 1417 af 22. december 2004 om ændring af lov om forbud mod forskelsbehandling på arbejdsmarkedet m.v. (Indsættelse af alder og handicap som kriterier i loven) indeholder følgende ikrafttrædelsesbestemmelse:
 
 § 2
 
